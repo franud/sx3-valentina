@@ -1,0 +1,1 @@
+{"id": "io.github.franud.sx3valentina", "version": "1.0.0", "name": "SX3 · Valentina de Montblanc", "description": "3Cat · 6 capítols en català", "types": ["series"], "idPrefixes": ["sx3valentina"], "resources": ["catalog", "meta", "stream"], "catalogs": [{"id": "sx3", "type": "series", "name": "SX3 · 3Cat"}]}
